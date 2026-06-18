@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "src/chatbot",
+    "outDir": "lib/typescript",
+    "declaration": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/chatbot"],
+  "exclude": ["node_modules", "lib", "src/example"]
+}

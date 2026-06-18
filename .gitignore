@@ -73,3 +73,9 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Android build artifacts in node_modules (prevent patch-package noise)
+node_modules/**/android/build/
+
+# Build output
+lib/
